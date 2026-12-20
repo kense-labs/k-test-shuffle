@@ -1,4 +1,4 @@
-namespace core;
+namespace test_shuffle_core;
 
 import std;
 

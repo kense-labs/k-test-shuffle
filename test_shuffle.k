@@ -1,7 +1,7 @@
 namespace test_shuffle;
 
 import std;
-import .internal.core;
+import .internal.test_shuffle_core;
 
 struct ShuffleOrder {
     ok:    bool   = false,
@@ -25,7 +25,7 @@ fn reorder_cases(n: i64, seed: i64) -> ShuffleOrder {
     var state = seed;
     var i = n - 1;
     while i > 0 {
-        state = core::next_lcg(state);
+        state = test_shuffle_core::next_lcg(state);
         let j = state % (i + 1);
         let tmp = out.order[i];
         out.order[i] = out.order[j];
