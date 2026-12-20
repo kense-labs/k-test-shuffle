@@ -1,6 +1,6 @@
 # k-test-shuffle
 
-K0850 · 测试顺序扰动 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0850 · 测试顺序扰动 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 确定性种子测试顺序扰动器（Fisher-Yates + LCG），保证相同种子可重放且重排结果严格为 0..n-1 的双射排列。
 
@@ -11,7 +11,7 @@ K0850 · 测试顺序扰动 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_shuffle;`：
 
 ```sh
-k add kense-labs/k-test-shuffle --version "^0.1.0"
+k add kense-labs/k-test-shuffle --version "^0.1.1"
 k lock
 k audit
 ```
