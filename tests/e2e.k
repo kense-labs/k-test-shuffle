@@ -15,5 +15,6 @@ fn main() {
     let bad = test_shuffle::reorder_cases(0, 1);
     assert(!bad.ok && bad.rc == 1);
     assert(test_shuffle::shuffle_diagnostic(bad.rc) == "invalid_case_count_or_seed");
+    assert(test_shuffle::shuffle_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
