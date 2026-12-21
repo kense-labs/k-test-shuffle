@@ -10,13 +10,13 @@ struct ShuffleOrder {
     order: i64[8] = [0; 8],
 }
 
-fn shuffle_diagnostic(rc: i64) -> const u8[:] {
+inline fn shuffle_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_case_count_or_seed"; }
     return "unknown_error";
 }
 
-fn reorder_cases(n: i64, seed: i64) -> ShuffleOrder {
+inline fn reorder_cases(n: i64, seed: i64) -> ShuffleOrder {
     if n <= 0 || n > 8 || seed < 0 {
         return ShuffleOrder { ok: false, rc: 1, .. };
     }
